@@ -1,0 +1,19 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-primary-50: #f3f6ff;
+  --color-primary-100: #e3e9ff;
+  --color-primary-200: #c0cdf7;
+  --color-primary-300: #9cabee;
+  --color-primary-400: #7888e5;
+  --color-primary-500: #5466dc;
+  --color-primary-600: #3f4fc0;
+  --color-primary-700: #303c96;
+  --color-primary-800: #212a6b;
+  --color-primary-900: #121741;
+  /* fonts */
+  --font-roboto: "Roboto", sans-serif;
+  --font-inter: "Inter", sans-serif;
+}
