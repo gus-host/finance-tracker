@@ -7,7 +7,7 @@ const initialState = {
   monthYear: localStorage?.getItem?.("monthYear")
     ? JSON.parse(localStorage.getItem("monthYear") as string)
     : {
-        month: date.getMonth() - 1,
+        month: date.getMonth(),
         year: date.getFullYear(),
       },
   user: localStorage?.getItem?.("userData")
