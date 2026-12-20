@@ -35,7 +35,7 @@ function AppLayout() {
 
     localStorage.setItem("userData", JSON.stringify(newUserData));
     dispatch(setUser(newUserData));
-  });
+  }, [dispatch]);
 
   return (
     <div className="font-roboto font-bold max-w-315 mx-auto px-7.5 pt-36.25 dvh">
